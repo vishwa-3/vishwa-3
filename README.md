@@ -38,7 +38,7 @@ DSA       ████████░░░░░░░░░░░░  LVL 40  
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/VIXXWA?theme=dark&font=Courier%20Prime&colors=%23121212%2C%20%234a2574%2C%20%23fff%2C%20%23fff%2C%20%23bf00ff%2C%20%23bf00ff%2C%20%23bf00ff%2C%20%23bf00ff&ext=heatmap" width="600" alt="LeetCode stats" />
+<img src="https://leetcard.jacoblin.cool/vishwa-3?theme=dark&font=Courier%20Prime&colors=%23121212%2C%20%234a2574%2C%20%23fff%2C%20%23fff%2C%20%23bf00ff%2C%20%23bf00ff%2C%20%23bf00ff%2C%20%23bf00ff&ext=heatmap" width="600" alt="LeetCode stats" />
 
 </div>
 

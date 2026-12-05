@@ -46,6 +46,7 @@ DSA       ████████░░░░░░░░░░░░  LVL 40  
 
 <div align="center">
 
+[![Live Portfolio](https://img.shields.io/badge/LIVE_SITE-vishwa--3.github.io%2Fportfolio-9333ea?style=for-the-badge&labelColor=0a0714&logo=googlechrome&logoColor=c084fc)](https://vishwa-3.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-vishwa3-4a2574?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=121212)](https://www.linkedin.com/in/vishwa3/)
 [![itch.io](https://img.shields.io/badge/ITCH.IO-MY_GAMES-bf00ff?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=121212)](https://vishwa3.itch.io/)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-VIXXWA-4a2574?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=121212)](https://leetcode.com/u/VIXXWA/)

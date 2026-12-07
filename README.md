@@ -49,7 +49,7 @@ DSA       ████████░░░░░░░░░░░░  LVL 40  
 [![Live Portfolio](https://img.shields.io/badge/LIVE_SITE-vishwa--3.github.io%2Fportfolio-9333ea?style=for-the-badge&labelColor=0a0714&logo=googlechrome&logoColor=c084fc)](https://vishwa-3.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-vishwa3-4a2574?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=121212)](https://www.linkedin.com/in/vishwa3/)
 [![itch.io](https://img.shields.io/badge/ITCH.IO-MY_GAMES-bf00ff?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=121212)](https://vishwa3.itch.io/)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-VIXXWA-4a2574?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=121212)](https://leetcode.com/u/VIXXWA/)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-VIXXWA-4a2574?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=121212)](https://leetcode.com/u/vishwa-3/)
 [![Pinterest](https://img.shields.io/badge/PINTEREST-vishwa3__-bf00ff?style=for-the-badge&logo=pinterest&logoColor=white&labelColor=121212)](https://in.pinterest.com/vishwa3_/)
 [![X](https://img.shields.io/badge/X-@vishwa3__-4a2574?style=for-the-badge&logo=x&logoColor=white&labelColor=121212)](https://x.com/vishwa3_)
 
